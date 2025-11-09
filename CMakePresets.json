@@ -1,0 +1,32 @@
+{
+	"version": 3,
+	"configurePresets": [
+		{
+			"name": "common",
+			"hidden": false,
+			"generator": "MinGW Makefiles",
+			"binaryDir": "build",
+			"cacheVariables": {
+				"CMAKE_MAKE_PROGRAM": "mingw32-make.exe",
+				"CMAKE_C_COMPILER": "gcc.exe",
+				"CMAKE_CXX_COMPILER": "g++.exe"
+			}
+		},
+		{
+			"name": "debug",
+			"inherits": "common",
+			"binaryDir": "build/Debug",
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "Debug"
+			}
+		},
+		{
+			"name": "release",
+			"inherits": "common",
+			"binaryDir": "build/Release",
+			"cacheVariables": {
+				"CMAKE_BUILD_TYPE": "Release"
+			}
+		}
+	]
+}
