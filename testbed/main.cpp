@@ -223,7 +223,7 @@ veekay::mat4 Camera::viewMatrix() const {
 
 	auto t = veekay::mat4::translation(-position);
 
-	return r * t;
+	return t * r;
 }
 
 veekay::mat4 Camera::viewLookAt() const {
